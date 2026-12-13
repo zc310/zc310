@@ -38,6 +38,17 @@
 | [**BoltDB Viewer**](https://github.com/zc310/boltdb_viewer) | BoltDB 数据库查看工具，支持桶与键值浏览、搜索、编辑及导出。 | Go · MyGo |
 | [**Pretty**](https://github.com/zc310/pretty) | JSON 格式化工具，支持自定义缩进与展开深度，并提供浏览器版本。 | Go · JavaScript |
 
+### GitHub 统计
+
+<p align="center">
+  <a href="https://github.com/zc310">
+    <img height="200" align="center" src="https://github-readme-stats.vercel.app/api?username=zc310&amp;show_icons=true&amp;locale=cn" alt="zc310 的 GitHub 统计">
+  </a>
+  <a href="https://github.com/zc310?tab=repositories">
+    <img height="200" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=zc310&amp;layout=compact&amp;langs_count=8&amp;card_width=320&amp;locale=cn" alt="zc310 的常用编程语言">
+  </a>
+</p>
+
 ### 在线体验
 
 无需安装，直接在浏览器中使用：
