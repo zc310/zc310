@@ -23,7 +23,7 @@
 主要使用 **Go** 开发文档处理工具、桌面应用和开发者工具，探索从命令行、桌面到浏览器的不同使用方式。
 
 - 📄 **文档处理**：围绕 OFD，提供解析、转换、渲染、校验、签章和阅读工具。
-- 🖥️ **桌面应用**：开发 OFD、Markdown 阅读器和 BoltDB 数据库查看工具。
+- 🖥️ **桌面应用**：开发 OFD、Markdown 阅读器、文本查看与编辑器，以及 BoltDB 数据库查看工具。
 - 🌐 **浏览器工具**：通过 WebAssembly 在本地处理文档，让常用功能打开网页即可使用。
 - 🧰 **开发者工具**：JSON 格式化、JSON-RPC 服务和 Go 工具库。
 
@@ -35,6 +35,7 @@
 | [**OFD Toolbox**](https://github.com/zc310/ofd-toolbox) | 浏览器中的 OFD 工具箱，支持格式转换、文档校验、发票抽取等，文件在本地处理。 | Go · WebAssembly |
 | [**OFD Viewer**](https://github.com/zc310/ofd-viewer) | 本地 OFD 阅读器，支持多文档标签、缩放、文字搜索和深色阅读。 | Go · Wails |
 | [**Markdown Viewer**](https://github.com/zc310/markdown-viewer) | 本地 Markdown 阅读器，支持文档排版与相对图片路径。 | Go · Wails |
+| [**Text Viewer**](https://github.com/zc310/text-viewer) | 原生桌面文本查看与编辑器，默认只读，支持多标签、多种编码、语法高亮和正则搜索。 | Go · MyGo |
 | [**BoltDB Viewer**](https://github.com/zc310/boltdb_viewer) | BoltDB 数据库查看工具，支持桶与键值浏览、搜索、编辑及导出。 | Go · MyGo |
 | [**Pretty**](https://github.com/zc310/pretty) | JSON 格式化工具，支持自定义缩进与展开深度，并提供浏览器版本。 | Go · JavaScript |
 
